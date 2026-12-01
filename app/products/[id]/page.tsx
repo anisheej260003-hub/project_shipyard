@@ -2,12 +2,39 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getProduct, products } from "../../data/products";
+import dynamic from "next/dynamic";
+import type { Metadata } from "next";
+const Reviews = dynamic(() => import("./Reviews"), {
+  loading: () => <p>Loading reviews...</p>,
+});
 
 export function generateStaticParams() {
   return products.map((product) => ({
     id: product.id,
   }));
 }
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+  const { id } = await params;
+  const product = getProduct(id);
+
+  if (!product) {
+    return {
+      title: "Product Not Found | ShipYard",
+      description: "The requested product could not be found.",
+    };
+  }
+
+  return {
+    title: `${product.name} | ShipYard`,
+    description: product.description,
+  };
+}
+
 
 export default async function ProductPage({
   params,
@@ -69,6 +96,7 @@ export default async function ProductPage({
           </ul>
         </div>
       </article>
+      <Reviews productId={product.id} />
     </main>
   );
 }
