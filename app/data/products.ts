@@ -23,7 +23,7 @@ export const products: Product[] = [
     accent: "#6c8cff",
     description: "Lightweight running shoes.",
     specs: ["Knit upper", "Foam midsole", "320g", "Unisex sizing"],
-    image: "/products/wave-runner.jpg",
+    image: "/project_shipyard/products/wave-runner.jpg",
   },
   {
     id: "pulse-buds",
@@ -35,7 +35,7 @@ export const products: Product[] = [
     accent: "#a06cff",
     description: "Wireless earbuds with clear sound.",
     specs: ["Noise cancellation", "8h battery", "USB-C", "IPX4"],
-  	image: "/products/pulse-buds.jpg",
+  	image: "/project_shipyard/products/pulse-buds.jpg",
   },
   {
     id: "nova-watch",
@@ -47,7 +47,7 @@ export const products: Product[] = [
     accent: "#39b8a5",
     description: "A smartwatch for everyday activities.",
     specs: ["Fitness tracking", "Heart rate monitor", "Water resistant", "Touch display"],
-    image: "/products/nova-watch.jpg",
+    image: "/project_shipyard/products/nova-watch.jpg",
   },
   {
     id: "orbit-speaker",
@@ -59,7 +59,7 @@ export const products: Product[] = [
     accent: "#f09b55",
     description: "Portable speaker with balanced sound.",
     specs: ["Bluetooth", "12h battery", "Portable", "USB-C"],
-    	image: "/products/orbit-speaker.jpg",
+    	image: "/project_shipyard/products/orbit-speaker.jpg",
   },
   {
     id: "flex-charger",
@@ -71,7 +71,7 @@ export const products: Product[] = [
     accent: "#e8789b",
     description: "Compact everyday charger.",
     specs: ["Fast charging", "USB-C", "Compact", "Universal compatibility"],
-    image: "/products/flex-charger.jpg",
+    image: "/project_shipyard/products/flex-charger.jpg",
   },
   {
     id: "street-kicks",
@@ -83,7 +83,7 @@ export const products: Product[] = [
     accent: "#8aab68",
     description: "Casual sneakers made for daily comfort.",
     specs: ["Soft lining", "Rubber sole", "Lightweight", "Everyday style"],
-     image: "/products/street-kicks.jpg",
+     image: "/project_shipyard/products/street-kicks.jpg",
   },
 ];
 
